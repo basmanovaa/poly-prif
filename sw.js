@@ -2,16 +2,15 @@
    Файлы приложения отдаются из кэша, поэтому оно открывается без интернета.
    Новая версия скачивается в фоне и включается при следующем запуске.
    Запросы к GitHub (синхронизация) не кэшируются и идут напрямую. */
-const CACHE = 'poly-prif-v1';
+const CACHE = 'poly-prif-v3';
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './miku.jpg',
-  './icons/icon-180.png',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-maskable-512.png'
+  './icon-180.png',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png'
 ];
 
 self.addEventListener('install', event => {

@@ -13,8 +13,8 @@
 <meta name="apple-mobile-web-app-title" content="Поля приф">
 <meta name="referrer" content="no-referrer">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/icon-180.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <style>
 /* Автономная версия: никаких внешних шрифтов, скриптов и аналитики.
    Палитра — чёрно-графитовая всегда, акцент — бирюзовый от #0b444e.
@@ -32,8 +32,6 @@ button{cursor:pointer}
 :focus-visible{outline:3px solid var(--pen);outline-offset:2px}
 .wrap{max-width:1180px;margin:0 auto;padding-left:calc(max(4vw,16px) + var(--sl));padding-right:calc(max(4vw,16px) + var(--sr))}
 .small{font-size:13px;color:var(--soft)}
-.bgart{position:fixed;right:-3vw;bottom:-3vw;width:min(46vw,540px);aspect-ratio:1;background:url(miku.jpg) center/cover no-repeat;opacity:.36;pointer-events:none;z-index:0;-webkit-mask-image:radial-gradient(closest-side,#000 58%,transparent);mask-image:radial-gradient(closest-side,#000 58%,transparent)}
-@media(max-width:600px){.bgart{width:78vw;opacity:.26}}
 header,main,.view{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
@@ -155,7 +153,6 @@ code{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);
 </style>
 </head>
 <body>
-<div class="bgart" aria-hidden="true"></div>
 
 <header class="wrap">
   <div class="top">
